@@ -46,7 +46,21 @@ Relative account representation, product penetration and a two-index strategic o
 | Districts | 77 |
 | Regions (aggregated) | 8 |
 
-Source: PKDD'99 Discovery Challenge, *Guide to the Financial Data Set* (Berka financial dataset). Raw source files are not included; obtain them independently from an authorized distribution and respect its terms. The local PBIX embeds detailed data; only redistribute it when authorized.
+### Dataset source
+
+- **Dataset:** Berka Financial Dataset
+- **Origin:** PKDD'99 Discovery Challenge, Prague, Czech Republic
+- **Period:** 1993–1998
+- **Academic repository:** [CTU Relational Dataset Repository](https://relational.fel.cvut.cz/dataset/Financial)
+- **Original-format dataset mirror:** [Berka Dataset](https://github.com/jlacko/berka-dataset)
+
+The analysis uses eight original relational files: `account.asc`,
+`card.asc`, `client.asc`, `disp.asc`, `district.asc`, `loan.asc`,
+`order.asc` and `trans.asc`.
+
+Raw data and the imported Power BI model are not redistributed
+in this repository. Obtain the source data independently and
+respect its applicable usage terms.
 
 ## Workflow
 
