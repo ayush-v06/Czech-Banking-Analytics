@@ -1,0 +1,11 @@
+# Keep detailed data and the imported report model private until redistribution is authorized.
+*.pbix
+*.pbit
+*.asc
+*.ASC
+*.csv
+*.xlsx
+.env
+.env.*
+*.bak
+*.log
